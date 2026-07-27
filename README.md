@@ -11,15 +11,10 @@ Computer Engineering Student | C++ Developer | AI Enthusiast
 </p>
 
 
-## 📊 GitHub Stats
+## 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=javadykazemlo&layout=compact&theme=tokyonight&hide_border=true" width="49%"/>
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=javadykazemlo&show_icons=true&theme=tokyonight&hide_border=true" width="49%"/>
-</p>
+![](https://github-readme-stats.vercel.app/api?username=javadykazemlo&show_icons=true&theme=tokyonight&hide_border=true)
 
-![](https://streak-stats.demolab.com?user=javadykazemlo&theme=tokyonight&hide_border=true)
 
 ## 🚀 Current Focus
 
