@@ -7,7 +7,7 @@ Computer Engineering Student | C++ Developer | AI Enthusiast
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,linux,git,github,html,vscode,cmake,python,json,VHDl" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,linux,html,git,github,vscode,cmake" />
 </p>
 
 
